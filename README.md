@@ -34,14 +34,18 @@ Specific benches:
       - [10G Chelsio T540](Xeon_E5-2650_8Cores/Chelsio_T540-CR/firewalls/results/fbsd14-c276570-BSDRP1.991/README.md)
     - 8 cores Atom C2758
       - [10G Chelsio T540](Atom_C2758_8Cores/Chelsio_T540-CR/firewalls/results/fbsd14-c276570-BSDRP1.991/README.md)
+      - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n316428 / BSDRP 2.4: ipfw and pf 6 to 16% slower than 2.3)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316428.BSDRP.2.4/README.md)
       - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n313366 / BSDRP 2.3)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n313366.BSDRP.2.3/README.md)
       - [10G Chelsio T520-SO (FreeBSD 15-n302145)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd15-n302145/README.md)
+      - [10G Intel 82599 (FreeBSD 16-CURRENT n316428 / BSDRP 2.4: ipfw and pf 7 to 16% slower than 2.3)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316428.BSDRP.2.4/README.md)
       - [10G Intel 82599 (FreeBSD 16-CURRENT n313366 / BSDRP 2.3)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n313366.BSDRP.2.3/README.md)
       - [10G Intel 82599 (FreeBSD 15-n302145)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd15-n302145/README.md)
       - [10G Intel 82599 (FreeBSD 14-c276570)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd14-c276570-BSDRP1.991/README.md)
     - 4 cores Atom C2558
       - [Intel i350](Atom_C2558_4Cores/Intel_i350/firewalls/results/fbsd12-stable.r354440.BSDRP.1.96/README.md)
     - 4 cores AMD GX-412TC
+      - [Intel i210 (FreeBSD 16-CURRENT n316428 / BSDRP 2.4, iflib prefer_mpring=1: 12 to 35% faster than the 2.4 default, still 5 to 20% slower than 2.3)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316428.BSDRP.2.4.prefer_mpring/README.md)
+      - [Intel i210 (FreeBSD 16-CURRENT n316428 / BSDRP 2.4, iflib simple_tx default: 16 to 39% slower than 2.3)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316428.BSDRP.2.4/README.md)
       - [Intel i210 (FreeBSD 16-CURRENT n313366 / BSDRP 2.3)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n313366.BSDRP.2.3/README.md)
       - [Intel i210 (FreeBSD 16-CURRENT n311215, no option RSS - direct dispatch)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n311215/README.md)
       - [Intel i210 (FreeBSD 16-CURRENT n311066, option RSS + net.isr tuning)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n311066.option-RSS.net.isr/README.md)
@@ -127,6 +131,7 @@ Specific benches:
     - [Impact of D58513 (e1000 UDP RSS hash type) on UDP forwarding, with tx_abdicate, 4 cores AMD GX-412TC (FreeBSD 16-CURRENT n311215)](AMD_GX-412TC_4Cores/Intel_i210AT/txabdicate/results/fbsd16-n311215.D58513/README.md)
     - [Impact of iflib simple_tx on forwarding performance with 4 cores AMD GX-412TC (FreeBSD 16-CURRENT n312956: +78% once D58513 landed)](AMD_GX-412TC_4Cores/Intel_i210AT/simple_tx/results/fbsd16-n312956/README.md)
     - [Impact of D58901 (iflib bounded buf_ring for simple_tx) on UDP forwarding, 4 cores AMD GX-412TC (FreeBSD 16-CURRENT n312956: -11.7% regression)](AMD_GX-412TC_4Cores/Intel_i210AT/simple_tx/results/fbsd16-n312956.D58901/README.md)
+    - [iflib transmit path, simple_tx (new default) versus mp_ring, 4 cores AMD GX-412TC (FreeBSD 16-CURRENT n316428 / BSDRP 2.4: mp_ring +27% inet4, +14% inet6)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316428.BSDRP.2.4.tx-path/README.md)
 
  - Packet filter (pf) tuning:
     - [Impact of states_hashsize table on pf performance on FreeBSD 12-head r332390 on Atom 8 core](Atom_C2758_8Cores/Chelsio_T540-CR/pf-states_hashsize/results/fbsd12-head.r332390/README.md)
