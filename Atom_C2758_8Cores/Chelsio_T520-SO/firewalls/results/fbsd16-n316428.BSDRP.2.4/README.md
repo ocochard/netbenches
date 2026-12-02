@@ -110,6 +110,9 @@ This method has a known limit on this machine: even at 40% of each
 configuration's median the 8 cores are 98-99% busy on both versions, so the
 shares say where the cycles go but not how many cycles a packet costs, and a
 cost spread evenly over the path, or one that only appears at saturation
-(contention), cannot show up. Locating the ipfw/pf regression needs a
-different approach, such as bisecting the 3062 commits between the two
-source revisions on a throughput-only ipfw-stateless inet4 bench.
+(contention), cannot show up.
+
+Update: counting mode located it. The slowdown is L1 instruction cache
+conflict misses caused by the kernel code layout, not extra work per packet;
+a kernel linked with a profile-guided function order recovers it, see
+[`fbsd16-n316428.BSDRP.2.4.function-ordering`](../fbsd16-n316428.BSDRP.2.4.function-ordering/README.md).

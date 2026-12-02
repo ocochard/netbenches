@@ -35,6 +35,7 @@ Specific benches:
     - 8 cores Atom C2758
       - [10G Chelsio T540](Atom_C2758_8Cores/Chelsio_T540-CR/firewalls/results/fbsd14-c276570-BSDRP1.991/README.md)
       - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n316428 / BSDRP 2.4: ipfw and pf 6 to 16% slower than 2.3)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316428.BSDRP.2.4/README.md)
+      - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n316428 / BSDRP 2.4, profile-ordered kernel: the ipfw/pf loss is an icache layout effect, recovered by function ordering)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316428.BSDRP.2.4.function-ordering/README.md)
       - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n313366 / BSDRP 2.3)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n313366.BSDRP.2.3/README.md)
       - [10G Chelsio T520-SO (FreeBSD 15-n302145)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd15-n302145/README.md)
       - [10G Intel 82599 (FreeBSD 16-CURRENT n316428 / BSDRP 2.4: ipfw and pf 7 to 16% slower than 2.3)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316428.BSDRP.2.4/README.md)
