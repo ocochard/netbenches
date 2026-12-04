@@ -41,6 +41,7 @@ Specific benches:
       - [10G Chelsio T520-SO (FreeBSD 15-n302145)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd15-n302145/README.md)
       - [10G Intel 82599 (FreeBSD 16-CURRENT n316428 / BSDRP 2.4: ipfw and pf 7 to 16% slower than 2.3)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316428.BSDRP.2.4/README.md)
       - [10G Intel 82599 (FreeBSD 16-CURRENT n316428 / BSDRP 2.4, generic function-ordered kernel + iflib prefer_mpring=1: 4 to 34% faster than stock 2.4, above 2.3 on all 14 points)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316428.BSDRP.2.4.generic-ordering.prefer_mpring/README.md)
+      - [10G Intel 82599 (FreeBSD 16-CURRENT n316428 / BSDRP image built from 425460b, function ordering and prefer_mpring by default: matches the hand-built kernel, at or above 2.3 on all 14 points)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316428.BSDRP.2.4-425460b/README.md)
       - [10G Intel 82599 (FreeBSD 16-CURRENT n313366 / BSDRP 2.3)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n313366.BSDRP.2.3/README.md)
       - [10G Intel 82599 (FreeBSD 15-n302145)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd15-n302145/README.md)
       - [10G Intel 82599 (FreeBSD 14-c276570)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd14-c276570-BSDRP1.991/README.md)
