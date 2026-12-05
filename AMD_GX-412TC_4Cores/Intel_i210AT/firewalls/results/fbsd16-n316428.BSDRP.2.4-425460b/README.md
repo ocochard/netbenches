@@ -36,6 +36,13 @@ Every one of the 70 iterations recorded, before traffic, this build-id,
 
 ![Impact of enabling firewalls on forwarding performance on FreeBSD 16-CURRENT n316428, BSDRP image built from 425460b](graph.png)
 
+Against 2.3 and the stock 2.4 image, side by side (data in
+`compare-inet4.data` / `compare-inet6.data`, plot with `gnuplot compare.plt`):
+
+![inet4: BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering](compare-inet4.png)
+
+![inet6: BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering](compare-inet6.png)
+
 Median values (pps), against the hand-built function-ordered kernel with
 mp_ring
 ([`fbsd16-n316428.BSDRP.2.4.function-ordering.prefer_mpring`](../fbsd16-n316428.BSDRP.2.4.function-ordering.prefer_mpring/README.md)),

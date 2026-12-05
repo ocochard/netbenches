@@ -46,6 +46,13 @@ variants), which move with their whole source file.
 
 ![Impact of enabling firewalls on forwarding performance, BSDRP image built from 425460b](graph.png)
 
+Against 2.3 and the stock 2.4 image, side by side (data in
+`compare-inet4.data` / `compare-inet6.data`, plot with `gnuplot compare.plt`):
+
+![inet4: BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering](compare-inet4.png)
+
+![inet6: BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering](compare-inet6.png)
+
 ## Against the hand-built ordered kernel, stock 2.4 and 2.3
 
 Median values (pps), against
