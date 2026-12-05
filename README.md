@@ -182,6 +182,12 @@ Specific benches:
     - [4 cores AMD GX-412TC (PC Engines APU2C4)](AMD_GX-412TC_4Cores/Intel_i210AT/tinc/results/fbsd13-r365873/README.md)
 
 Synthesis:
+  - ![BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering, inet4, APU2 / Intel i210](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316428.BSDRP.2.4-425460b/compare-inet4.png)
+  - ![BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering, inet6, APU2 / Intel i210](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316428.BSDRP.2.4-425460b/compare-inet6.png)
+  - ![BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering, inet4, Atom C2758 / Chelsio T520-SO](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316428.BSDRP.2.4-425460b/compare-inet4.png)
+  - ![BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering, inet6, Atom C2758 / Chelsio T520-SO](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316428.BSDRP.2.4-425460b/compare-inet6.png)
+  - ![BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering, inet4, Atom C2758 / Intel 82599](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316428.BSDRP.2.4-425460b/compare-inet4.png)
+  - ![BSDRP 2.3 vs stock 2.4 vs 2.4 image with function ordering, inet6, Atom C2758 / Intel 82599](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316428.BSDRP.2.4-425460b/compare-inet6.png)
   - ![firewalls impact on forwarding performance with differents 10Gb/s hardware](synthesis/10G/hardware.png)
   - ![firewalls impact on forwarding performance with differents 40Gb/s hardware](synthesis/40G/hardware.png)
   - ![Interface-based VPNs (WireGuard if_wg, OpenVPN DCO, IPsec VTI) on APU2 with FreeBSD 16-CURRENT n313366](synthesis/VPNs-APU2.png)
