@@ -49,6 +49,8 @@ Specific benches:
     - 4 cores Atom C2558
       - [Intel i350](Atom_C2558_4Cores/Intel_i350/firewalls/results/fbsd12-stable.r354440.BSDRP.1.96/README.md)
     - 4 cores AMD GX-412TC
+      - [Intel i210 (FreeBSD 16-CURRENT n316981 / BSDRP image, kernel functions ordered by lld cdsort from the call graph: +2 to +18% over the image's order list, still 2 to 17% below 2.4 + mp_ring)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316981.BSDRP.cdsort/README.md)
+      - [Intel i210 (FreeBSD 16-CURRENT n316981 / BSDRP image, regenerated hotness order list: worse, -18 to +6% against the image's list)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316981.BSDRP.hotness-reorder/README.md)
       - [Intel i210 (FreeBSD 16-CURRENT n316981 / BSDRP image, mp_ring removed upstream: new iflib tx path is level to 19% faster than the old simple_tx, but 11 to 27% slower than the 2.4 image with mp_ring and 2 to 25% slower than 2.3)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316981.BSDRP/README.md)
       - [Intel i210 (FreeBSD 16-CURRENT n316428 / BSDRP image built from 425460b, function ordering and prefer_mpring by default: matches the hand-built kernel within 1%, 25 to 67% faster than the 2.4 default)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316428.BSDRP.2.4-425460b/README.md)
       - [Intel i210 (FreeBSD 16-CURRENT n316428 / BSDRP 2.4, function-ordered kernel + iflib prefer_mpring=1: 26 to 68% faster than the 2.4 default, back to 2.3 level, inet4 forwarding +11% over 2.3)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316428.BSDRP.2.4.function-ordering.prefer_mpring/README.md)
