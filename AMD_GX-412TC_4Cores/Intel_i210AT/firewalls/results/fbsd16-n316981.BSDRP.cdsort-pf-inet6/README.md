@@ -109,4 +109,7 @@ The three cdsort kernels move single data points by up to 46% with
 the layout. Any one layout result on this 32 KB L1i CPU should be read with
 that margin.
 
+ipfw built in, with ipfw profiles in the graph, is tested in
+[`fbsd16-n316981.BSDRP.cdsort-ipfw`](../fbsd16-n316981.BSDRP.cdsort-ipfw/README.md).
+
 The bench log is [`../run-n316981-cdsort-pf6.log`](../run-n316981-cdsort-pf6.log).
