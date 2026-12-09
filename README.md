@@ -55,6 +55,8 @@ Specific benches:
     - 4 cores Atom C2558
       - [Intel i350](Atom_C2558_4Cores/Intel_i350/firewalls/results/fbsd12-stable.r354440.BSDRP.1.96/README.md)
     - 4 cores AMD GX-412TC
+      - [Intel i210 (FreeBSD 16-CURRENT n316981 / BSDRP image, pf built in, kernel ordered by lld cdsort with pf and inet6 profiles: best n316981 kernel, faster than the image on 13 of 14 points, forwarding above 2.4 + mp_ring, firewalls still 4 to 17% below)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316981.BSDRP.cdsort-pf-inet6/README.md)
+      - [Intel i210 (FreeBSD 16-CURRENT n316981 / BSDRP image, pf built in, kernel ordered by lld cdsort with pf but no inet6 profiles: slower than the APU2-only graph on 12 of 14 points, inet6 down to -30%)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316981.BSDRP.cdsort-pf/README.md)
       - [Intel i210 (FreeBSD 16-CURRENT n316981 / BSDRP image, kernel ordered by lld cdsort from a call graph merged across APU2, 82599 and T520: slower than the APU2-only graph on 12 of 14 points, up to -22%)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316981.BSDRP.cdsort-generic/README.md)
       - [Intel i210 (FreeBSD 16-CURRENT n316981 / BSDRP image, kernel functions ordered by lld cdsort from the call graph: +2 to +18% over the image's order list, still 2 to 17% below 2.4 + mp_ring)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316981.BSDRP.cdsort/README.md)
       - [Intel i210 (FreeBSD 16-CURRENT n316981 / BSDRP image, regenerated hotness order list: worse, -18 to +6% against the image's list)](AMD_GX-412TC_4Cores/Intel_i210AT/firewalls/results/fbsd16-n316981.BSDRP.hotness-reorder/README.md)

@@ -103,4 +103,10 @@ Limits:
     of the ipfw profiles.
   - Whole functions move; their cold paths stay inside the hot block.
 
+The pf part of the module limit is addressed in
+[`fbsd16-n316981.BSDRP.cdsort-pf`](../fbsd16-n316981.BSDRP.cdsort-pf/README.md)
+(pf built in) and
+[`fbsd16-n316981.BSDRP.cdsort-pf-inet6`](../fbsd16-n316981.BSDRP.cdsort-pf-inet6/README.md)
+(pf built in, inet6 profiles added).
+
 The bench log is [`../run-n316981-cdsort.log`](../run-n316981-cdsort.log).
