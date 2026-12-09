@@ -89,8 +89,11 @@ below 2.3.
 
 Limits:
 
-  - The call graph comes from APU2 inet4 profiles only. Making it generic
-    for BSDRP needs n316981 profiles of the other platforms, merged.
+  - The call graph comes from APU2 inet4 profiles only. A graph merged with
+    82599 and T520 profiles was tested in
+    [`fbsd16-n316981.BSDRP.cdsort-generic`](../fbsd16-n316981.BSDRP.cdsort-generic/README.md):
+    it helps the 10G machines a little but costs the APU2 up to 21.6%
+    against this kernel.
   - The firewall modules (`ipfw.ko`, `pf.ko`, `ipl.ko`) are outside the
     kernel link, so their arcs cannot be used; `ipfw_chk` is the top function
     of the ipfw profiles.

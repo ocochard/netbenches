@@ -103,13 +103,15 @@ Limits of this comparison:
 ## CPU profiles
 
 [`PMC/`](PMC/) holds hwpmc profiles of this kernel (event `BU_CPU_CLK_UNHALTED`,
-inet4, folded call graphs and flamegraphs), taken below saturation with
+folded call graphs and flamegraphs), taken below saturation with
 [`PMC/profile.sh`](PMC/profile.sh): 300 Kpps for forwarding, ipfw-stateful and
 ipfw-stateless, 250 Kpps for ipf-stateless, 150 Kpps for ipf-stateful,
 pf-stateful and pf-stateless. Receiver rate equals sender rate except
-ipf-stateful (0.89% loss, near saturation). They were used to rebuild the
-kernel function order: see
-[`fbsd16-n316981.BSDRP.hotness-reorder`](../fbsd16-n316981.BSDRP.hotness-reorder/README.md)
-and [`fbsd16-n316981.BSDRP.cdsort`](../fbsd16-n316981.BSDRP.cdsort/README.md).
+ipf-stateful (0.89% loss, near saturation). Two inet6 profiles,
+`forwarding.inet6` and `ipfw-stateless.inet6`, were added for the generic
+call graph. They were used to rebuild the kernel function order: see
+[`fbsd16-n316981.BSDRP.hotness-reorder`](../fbsd16-n316981.BSDRP.hotness-reorder/README.md),
+[`fbsd16-n316981.BSDRP.cdsort`](../fbsd16-n316981.BSDRP.cdsort/README.md)
+and [`fbsd16-n316981.BSDRP.cdsort-generic`](../fbsd16-n316981.BSDRP.cdsort-generic/README.md).
 
 The bench log is [`../run-n316981.log`](../run-n316981.log).
