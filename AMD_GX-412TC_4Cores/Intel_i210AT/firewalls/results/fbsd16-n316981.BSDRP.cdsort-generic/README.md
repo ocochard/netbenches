@@ -113,7 +113,12 @@ its functions with inet4 (driver, iflib, `ether_*`). The generic layout pulls
 the likely cause of the loss; it was not measured with cache counters.
 
 On the 10G machines the same kernel is faster than the image on 11 (82599)
-and 10 (T520) of 14 points, by a few percent. See their READMEs.
+and 10 (T520) of 14 points, by a few percent. See their READMEs. The
+APU2-only kernel on those machines
+([82599](../../../../../Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316981.BSDRP.cdsort/README.md),
+[T520](../../../../../Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316981.BSDRP.cdsort/README.md))
+is below this one on 10 and 9 of 14 points, by up to 10.8% (ipfw-stateful
+inet6 on the 82599), and stays within -6.6% to +6.1% of the image.
 
 Limits:
 

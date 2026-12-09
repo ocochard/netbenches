@@ -34,6 +34,7 @@ Specific benches:
       - [10G Chelsio T540](Xeon_E5-2650_8Cores/Chelsio_T540-CR/firewalls/results/fbsd14-c276570-BSDRP1.991/README.md)
     - 8 cores Atom C2758
       - [10G Chelsio T540](Atom_C2758_8Cores/Chelsio_T540-CR/firewalls/results/fbsd14-c276570-BSDRP1.991/README.md)
+      - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n316981 / BSDRP image, kernel ordered by lld cdsort from the APU2-only call graph: -5.8 to +6.1% against the image, below the merged graph on 9 of 14 points)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316981.BSDRP.cdsort/README.md)
       - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n316981 / BSDRP image, kernel ordered by lld cdsort from a call graph merged across APU2, 82599 and T520: mixed, -7.9 to +6.1% against the image)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316981.BSDRP.cdsort-generic/README.md)
       - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n316981 / BSDRP image, mp_ring removed from iflib: cxgbe is not iflib, level with the 2.4 image, -5.9 to +2.8%)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316981.BSDRP/README.md)
       - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n316428 / BSDRP 2.4: ipfw and pf 6 to 16% slower than 2.3)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316428.BSDRP.2.4/README.md)
@@ -42,6 +43,7 @@ Specific benches:
       - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n316428 / BSDRP image built from 425460b, function ordering by default: matches the hand-built kernel, 0 to 21% faster than stock 2.4, at or above 2.3 on 12 of 14 points)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316428.BSDRP.2.4-425460b/README.md)
       - [10G Chelsio T520-SO (FreeBSD 16-CURRENT n313366 / BSDRP 2.3)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n313366.BSDRP.2.3/README.md)
       - [10G Chelsio T520-SO (FreeBSD 15-n302145)](Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd15-n302145/README.md)
+      - [10G Intel 82599 (FreeBSD 16-CURRENT n316981 / BSDRP image, kernel ordered by lld cdsort from the APU2-only call graph: -6.6 to +4.6% against the image, below the merged graph on 10 of 14 points)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316981.BSDRP.cdsort/README.md)
       - [10G Intel 82599 (FreeBSD 16-CURRENT n316981 / BSDRP image, kernel ordered by lld cdsort from a call graph merged across APU2, 82599 and T520: faster than the image on 11 of 14 points, up to +5.9%)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316981.BSDRP.cdsort-generic/README.md)
       - [10G Intel 82599 (FreeBSD 16-CURRENT n316981 / BSDRP image, mp_ring removed upstream: 2 to 14% slower than the 2.4 image with mp_ring, within 3.5% of 2.3)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316981.BSDRP/README.md)
       - [10G Intel 82599 (FreeBSD 16-CURRENT n316428 / BSDRP 2.4: ipfw and pf 7 to 16% slower than 2.3)](Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316428.BSDRP.2.4/README.md)

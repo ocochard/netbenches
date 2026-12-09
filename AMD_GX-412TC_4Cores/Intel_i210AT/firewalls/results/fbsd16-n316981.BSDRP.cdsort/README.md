@@ -93,7 +93,11 @@ Limits:
     82599 and T520 profiles was tested in
     [`fbsd16-n316981.BSDRP.cdsort-generic`](../fbsd16-n316981.BSDRP.cdsort-generic/README.md):
     it helps the 10G machines a little but costs the APU2 up to 21.6%
-    against this kernel.
+    against this kernel. This kernel benched on the 10G machines stays
+    within -6.6% to +6.1% of the image there
+    ([82599](../../../../../Atom_C2758_8Cores/Intel_82599/firewalls/results/fbsd16-n316981.BSDRP.cdsort/README.md),
+    [T520](../../../../../Atom_C2758_8Cores/Chelsio_T520-SO/firewalls/results/fbsd16-n316981.BSDRP.cdsort/README.md)),
+    below the merged graph on 10 and 9 of 14 points, by up to 10.8%.
   - The firewall modules (`ipfw.ko`, `pf.ko`, `ipl.ko`) are outside the
     kernel link, so their arcs cannot be used; `ipfw_chk` is the top function
     of the ipfw profiles.
